@@ -1,0 +1,12 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+# Pipeline data stays local; only the small dashboard bundle is committed.
+data/*
+!data/published/
+/mlruns/
+/models/
+/logs/
+.pytest_cache/

@@ -1,0 +1,7 @@
+-r requirements.txt
+pytest>=8
+pyyaml>=6
+# Only needed for the modeling experiment and the EDA plots (and their tests):
+lightgbm>=4.0
+scikit-learn>=1.3
+matplotlib>=3.8
