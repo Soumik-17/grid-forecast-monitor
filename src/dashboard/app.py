@@ -211,9 +211,9 @@ def quality_page() -> None:
         "Region": q["respondent"], "Hours": q["hours"], "Missing demand %": q["missing_demand_pct"],
         "Missing forecast %": q["missing_forecast_pct"], "Longest gap (h)": q["longest_gap_hours"],
         "Quarantined rows": q["quarantined_rows"], "Outlier hours": q["outlier_hours"],
-        "Imputed hours": q["imputed_hours"], "Hours since last reading": q["lag_hours"]})
+        "Imputed hours": q["imputed_hours"], "Hours since last reading": q["latest_demand"].map(hours_since)})
     st.dataframe(show.style.format({"Missing demand %": "{:.2f}", "Missing forecast %": "{:.2f}",
-                                    "Hours since last reading": q["latest_demand"].map(hours_since), "Hours": "{:,}"}),
+                                    "Hours since last reading": "{:.0f}", "Hours": "{:,}"}),
                  hide_index=True, **FIT)
     st.altair_chart(alt.Chart(show).mark_bar().encode(
         x=alt.X("Region:N", sort="-y"), y="Missing demand %:Q",
