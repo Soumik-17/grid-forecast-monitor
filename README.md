@@ -2,7 +2,7 @@
 
 **How accurate, and how biased, are US grid operators' day-ahead demand forecasts, and how would you know when one quietly goes wrong?**
 
-A one-command pipeline and dashboard that pulls hourly demand and the operators' own published day-ahead forecasts for 12 US balancing authorities from the EIA's public API, checks the data, measures forecast quality over time, and flags regions whose forecasts are drifting.
+An ETL pipeline and dashboard that pulls hourly demand and the operators' own published day-ahead forecasts for 12 US balancing authorities from the EIA's public API, checks the data, measures forecast quality over time, and flags regions whose forecasts are drifting.
 
 Live demo: https://grid-forecast-monitor.streamlit.app/
 
