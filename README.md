@@ -4,7 +4,7 @@
 
 A one-command pipeline and dashboard that pulls hourly demand and the operators' own published day-ahead forecasts for 12 US balancing authorities from the EIA's public API, checks the data, measures forecast quality over time, and flags regions whose forecasts are drifting.
 
-<!-- Live demo: https://grid-forecast-monitor.streamlit.app/ -->
+Live demo: https://grid-forecast-monitor.streamlit.app/
 
 > **Status:** the pipeline and dashboard run end to end on live data, and the dashboard is deployed on Streamlit Community Cloud. Data is refreshed on demand with one command (see [Keeping the data fresh](#keeping-the-data-fresh)).
 
